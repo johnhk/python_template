@@ -31,3 +31,9 @@ select = ["E", "F", "I", "UP", "B"]
 [tool.ty.rules]
 # Optional: tune specific rules to "error", "warn", or "ignore"
 # possibly-unresolved-reference = "warn"
+
+
+[tool.poe.tasks]
+format = "uv run ruff format ./src/ --check"
+formatx = "ruff format ./src/ --check"
+
